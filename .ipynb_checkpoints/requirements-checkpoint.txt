@@ -1,0 +1,23 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+
+# PyTorch + HuggingFace ecosystem
+torch==2.2.2
+transformers==4.41.2
+sentence-transformers==2.7.0
+
+# LangChain + Community modules
+langchain==0.2.3
+langchain-community==0.2.3
+
+# Vector stores, embeddings
+faiss-cpu==1.7.4
+
+# Neo4j driver
+neo4j==5.22.0
+
+# Utilities
+tqdm==4.66.4
+python-dotenv==1.0.1
+PyMuPDF==1.24.4   # for PDF parsing
